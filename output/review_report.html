@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقرير مراجعة المخططات الإنشائية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 40px auto;
+            max-width: 900px;
+            line-height: 1.8;
+            color: #2d3748;
+            padding: 20px;
+            background-color: #f7fafc;
+        }
+        .report-container {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            border: 1px solid #e2e8f0;
+        }
+        h1, h2, h3, h4 {
+            color: #1a365d;
+            font-weight: 700;
+            margin-top: 1.5em;
+            margin-bottom: 0.5em;
+        }
+        h1 {
+            font-size: 2.2rem;
+            border-bottom: 3px solid #3182ce;
+            padding-bottom: 12px;
+            text-align: center;
+            margin-top: 0;
+        }
+        h2 {
+            font-size: 1.6rem;
+            border-bottom: 2px solid #edf2f7;
+            padding-bottom: 8px;
+        }
+        h3 {
+            font-size: 1.3rem;
+            color: #2b6cb0;
+        }
+        p, li {
+            font-size: 1.05rem;
+        }
+        ul, ol {
+            padding-right: 25px;
+            padding-left: 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.95rem;
+        }
+        th, td {
+            border: 1px solid #cbd5e0;
+            padding: 12px 15px;
+            text-align: right;
+        }
+        th {
+            background-color: #ebf8ff;
+            color: #2b6cb0;
+            font-weight: 700;
+        }
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        hr {
+            border: 0;
+            height: 1px;
+            background: #e2e8f0;
+            margin: 30px 0;
+        }
+        blockquote {
+            margin: 20px 0;
+            padding: 15px 20px;
+            background-color: #ebf8ff;
+            border-right: 5px solid #3182ce;
+            border-left: none;
+            color: #2d3748;
+            font-style: italic;
+        }
+        @media print {
+            body {
+                background-color: #fff;
+                margin: 0;
+                padding: 0;
+            }
+            .report-container {
+                box-shadow: none;
+                border: none;
+                padding: 0;
+            }
+            table {
+                page-break-inside: avoid;
+            }
+            tr {
+                page-break-inside: avoid;
+                page-break-after: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="report-container">
+        <p>بصفتي مهندسًا إنشائيًا أول، أقدم التقرير الفني الأولي التالي بناءً على المخططات المرفوعة.</p>
+<hr />
+<h1>المرحلة 0 – فهرسة الملفات (Document Indexing)</h1>
+<p>تمت مراجعة مجموعة من اللوحات المعمارية المرفوعة. الجدول التالي يفهرس جميع اللوحات التي تم استلامها ومراجعتها.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">رقم الملف</th>
+<th style="text-align: left;">اسم اللوحة</th>
+<th style="text-align: left;">عدد الصفحات</th>
+<th style="text-align: left;">الحالة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">A0.0 COVER PAGE</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">A0.1 PROJECT INFORMATION</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">A0.2 GENERAL NOTES</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">A1.0 SITE PLAN</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">A1.1 FOUNDATION PLAN</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">6</td>
+<td style="text-align: left;">A1.2 1ST FLOOR PLAN</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">A1.3 2ND FLOOR PLAN</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">A1.4 ROOF PLAN</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">9</td>
+<td style="text-align: left;">A1.5 1ST FLOOR RCP / ELECTRICAL PLAN</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">10</td>
+<td style="text-align: left;">A1.6 2ND REF. CEILING PLAN / ELECTRICAL PLAN</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">11</td>
+<td style="text-align: left;">A1.7 DETAIL PLANS</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">12</td>
+<td style="text-align: left;">A2.0 SOUTH ELEVATION</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">13</td>
+<td style="text-align: left;">A2.1 WEST ELEVATION</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">14</td>
+<td style="text-align: left;">A2.2 NORTH ELEVATION</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">15</td>
+<td style="text-align: left;">A2.3 EAST ELEVATION</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">16</td>
+<td style="text-align: left;">A2.4 INTERIOR ELEVATIONS</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">17</td>
+<td style="text-align: left;">A2.5 INTERIOR ELEVATIONS</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">18</td>
+<td style="text-align: left;">A3.0 BUILDING SECTION</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">19</td>
+<td style="text-align: left;">A3.1 BUILDING SECTION</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">20</td>
+<td style="text-align: left;">A3.2 SECTIONS</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">21</td>
+<td style="text-align: left;">A4.0 TYPICAL DETAILS</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">22</td>
+<td style="text-align: left;">A4.1 DECORATIVE DETAILS</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">23</td>
+<td style="text-align: left;">A4.2 EXTERIOR DETAILS</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">24</td>
+<td style="text-align: left;">A4.3 DOORS &amp; WINDOWS</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+<tr>
+<td style="text-align: left;">25</td>
+<td style="text-align: left;">A5.0 SCHEDULES</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">مقروء</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1>المرحلة 1 – فهم المشروع</h1>
+<p>تم استخلاص المعلومات التالية من المخططات المعمارية المقدمة.</p>
+<h3>جدول ملخص:</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">البند</th>
+<th style="text-align: left;">القيمة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>اسم المشروع</strong></td>
+<td style="text-align: left;">Virginia's Farmhouse</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>نوع المشروع</strong></td>
+<td style="text-align: left;">فيلا سكنية جديدة (New Single-Family House)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>عدد الطوابق</strong></td>
+<td style="text-align: left;">طابقين + مساحة تخزين غير مكتملة في السطح (Attic) + فراغ صحي (Crawlspace)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>النظام الإنشائي</strong></td>
+<td style="text-align: left;">هيكل خشبي (Wood Frame Construction) - حسب ما هو ظاهر في الملاحظات والقطاعات</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>الأساسات</strong></td>
+<td style="text-align: left;">قواعد خرسانية مستمرة (Concrete Footer) مع جدار من الطوب الإسمنتي (CMU) وأعمدة خرسانية دائرية (Concrete Pier)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>البلاطات</strong></td>
+<td style="text-align: left;">نظام جوائز خشبية (Wood Joists)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>رتبة الخرسانة</strong></td>
+<td style="text-align: left;"><strong>غير ظاهر بالمخططات المرفوعة</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>رتبة الحديد</strong></td>
+<td style="text-align: left;"><strong>غير ظاهر بالمخططات المرفوعة</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>الأكواد المستخدمة</strong></td>
+<td style="text-align: left;">تم ذكر أكواد بناء وكهرباء وحريق محلية (2014 State Building Code) ولكن لم يتم تحديد الكود الإنشائي المعتمد للتصميم.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>المعلومات الناقصة</strong></td>
+<td style="text-align: left;">جميع المواصفات الإنشائية، جداول التسليح، تفاصيل الوصلات، أبعاد العناصر الإنشائية، ومخططات الهيكل الإنشائي التفصيلية.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1>المرحلة 2 – اكتمال المخططات</h1>
+<p>المخططات المرفوعة هي <strong>مخططات معمارية</strong> ولا تحتوي على مجموعة المخططات الإنشائية اللازمة للتنفيذ. القائمة التالية توضح المخططات الإنشائية <strong>المفقودة</strong>:</p>
+<ul>
+<li>ملاحظات إنشائية عامة (Structural General Notes).</li>
+<li>جداول القواعد (Footing Schedules).</li>
+<li>جداول الأعمدة (Column Schedules).</li>
+<li>جداول الكمرات/الجوائز (Beam/Girder Schedules).</li>
+<li>مخططات الهيكل الإنشائي (Framing Plans) للطوابق والسقف.</li>
+<li>تفاصيل تسليح جميع العناصر الخرسانية (قواعد، أعمدة، جدران).</li>
+<li>تفاصيل الوصلات الإنشائية للهيكل الخشبي.</li>
+<li>مخططات وتفاصيل الجدران المقاومة للأحمال الجانبية (Shear Walls).</li>
+<li>الحسابات الإنشائية.</li>
+</ul>
+<hr />
+<h1>المرحلة 3 – المراجعة الفنية التفصيلية</h1>
+<p>هذه المراجعة تستند إلى المعلومات المحدودة المتوفرة في المخططات المعمارية.</p>
+<h2>A. المحاور</h2>
+<ul>
+<li><strong>ملاحظة مؤكدة:</strong> لا يوجد نظام محاور إنشائي (Structural Grid) مرقم (مثل A, B, C... و 1, 2, 3...). هذا يجعل تحديد مواقع العناصر الإنشائية بدقة أمراً صعباً وعرضة للأخطاء.</li>
+</ul>
+<h2>B. الأساسات (لوحة A1.1)</h2>
+<ul>
+<li><strong>الترقيم:</strong> لا يوجد ترقيم أو نموذج موحد للقواعد أو الأعمدة الخرسانية.</li>
+<li><strong>الأبعاد:</strong> أبعاد القواعد الخرسانية المستمرة (العرض والارتفاع) <strong>غير ظاهرة بالمخططات المرفوعة</strong>.</li>
+<li><strong>المناسيب:</strong> مناسيب التأسيس <strong>غير ظاهرة بالمخططات المرفوعة</strong>.</li>
+<li><strong>التسليح:</strong> تفاصيل التسليح (القطر، العدد، التباعد) لجميع عناصر الأساسات <strong>غير ظاهرة بالمخططات المرفوعة</strong>. التفصيلة 6/A4.0 تذكر "Rebar per structural code" وهي ملاحظة عامة وغير كافية للتنفيذ.</li>
+</ul>
+<h2>C. الأعمدة</h2>
+<ul>
+<li><strong>الموقع:</strong> تم تحديد مواقع بعض الأعمدة الخشبية (4x4 PT Wood Post) وأعمدة الشرفة (6x6 Porch Post) بشكل معماري.</li>
+<li><strong>الاستمرارية:</strong> استمرارية الأعمدة عبر الطوابق <strong>غير واضحة</strong>.</li>
+<li><strong>الأبعاد:</strong> تم ذكر أبعاد اسمية (4x4, 6x6) ولكن لا توجد جداول تحدد المواصفات الدقيقة أو الأنواع.</li>
+<li><strong>التفاصيل:</strong> تفاصيل التوصيل بين الأعمدة والأساسات أو الكمرات <strong>غير متوفرة</strong>.</li>
+</ul>
+<h2>D. الكمرات</h2>
+<ul>
+<li><strong>ملاحظة مؤكدة:</strong> لوحة A1.1 تشير إلى وجود "Glulam Girders Above" ولكن لا يوجد مخطط يوضح مواقعها، أبعادها، أو تفاصيلها.</li>
+<li><strong>الاستمرارية والاتصال:</strong> تفاصيل استمرارية واتصال الجوائز الخشبية (Joists) والكمرات (Girders) <strong>غير متوفرة</strong>.</li>
+</ul>
+<h2>E. البلاطات</h2>
+<ul>
+<li><strong>النوع:</strong> النظام الموضح هو نظام جوائز خشبية (2x12 Joists @ 16" OC) مع أرضية خشبية.</li>
+<li><strong>السماكة:</strong> سماكة الأرضية الخشبية النهائية مذكورة، ولكن طبقات التغطية الإنشائية (Subfloor) مذكورة كـ "3/4 Plywood" بدون مواصفات إضافية.</li>
+<li><strong>الفتحات:</strong> الفتحات المعمارية (مثل السلالم) موضحة، ولكن لا توجد تفاصيل لتدعيم الجوائز الخشبية حول هذه الفتحات.</li>
+</ul>
+<h2>F. السلالم</h2>
+<ul>
+<li><strong>الهندسة:</strong> الأبعاد المعمارية للسلالم موضحة.</li>
+<li><strong>التفاصيل الإنشائية:</strong> التفاصيل الإنشائية للدعامات الحاملة للسلالم (Stringers/Carriage) غير كافية. التفصيلة 7/A4.0 تظهر "2x12 Wood Carriage" كتفصيلة نموذجية ولكنها غير مرتبطة بمخطط تنفيذي.</li>
+</ul>
+<h2>G. الجدران الخرسانية / القص</h2>
+<ul>
+<li><strong>ملاحظة مؤكدة:</strong> لا يوجد تحديد أو تصميم لجدران القص (Shear Walls) اللازمة لمقاومة الأحمال الجانبية (الرياح والزلازل)، وهو عنصر حاسم في الهياكل الخشبية.</li>
+</ul>
+<h2>H. التفاصيل الإنشائية</h2>
+<ul>
+<li><strong>ملاحظة مؤكدة:</strong> جميع التفاصيل الإنشائية اللازمة للتنفيذ (تسليح، وصلات، تثبيت) <strong>مفقودة</strong>. التفاصيل الموجودة (مثل 6/A4.0) هي تفاصيل معمارية نموذجية تفتقر إلى المعلومات الهندسية الدقيقة.</li>
+</ul>
+<h2>I. التنسيق المعماري</h2>
+<ul>
+<li><strong>ملاحظة:</strong> لا يمكن الحكم على التنسيق مع النظام الإنشائي لعدم وجود مخططات إنشائية. يبدو أن النظام الإنشائي المقترح (هيكل خشبي) متوافق مع التصميم المعماري، ولكنه يتطلب تصميمًا هندسيًا كاملاً.</li>
+</ul>
+<hr />
+<h1>المرحلة 4 – تصنيف الملاحظات</h1>
+<ul>
+<li><strong>حرج (CRITICAL):</strong> غياب كامل للمخططات والتفاصيل الإنشائية.</li>
+<li><strong>متوسط (MEDIUM):</strong> عدم وجود نظام محاور إنشائي.</li>
+<li><strong>بسيط (MINOR):</strong> لا توجد ملاحظات بسيطة حالياً نظراً لحجم الملاحظات الحرجة.</li>
+</ul>
+<hr />
+<h1>المرحلة 5 – جدول الملاحظات</h1>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">رقم</th>
+<th style="text-align: left;">اللوحة</th>
+<th style="text-align: left;">العنصر</th>
+<th style="text-align: left;">الملاحظة</th>
+<th style="text-align: left;">الخطورة</th>
+<th style="text-align: left;">السبب</th>
+<th style="text-align: left;">الإجراء المطلوب</th>
+<th style="text-align: left;">المسؤول</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">كل اللوحات</td>
+<td style="text-align: left;">التصميم الإنشائي</td>
+<td style="text-align: left;">غياب كامل للمخططات الإنشائية (جداول، تفاصيل تسليح، مخططات الهيكل).</td>
+<td style="text-align: left;"><strong>حرج</strong></td>
+<td style="text-align: left;">لا يمكن تنفيذ المشروع أو تسعيره أو مراجعته بدون تصميم إنشائي معتمد.</td>
+<td style="text-align: left;">إعداد مجموعة كاملة من المخططات الإنشائية من قبل مهندس إنشائي مرخص.</td>
+<td style="text-align: left;">المصمم الإنشائي</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">A1.1, A4.0</td>
+<td style="text-align: left;">الأساسات</td>
+<td style="text-align: left;">أبعاد وتسليح ونوع الخرسانة لجميع عناصر الأساسات غير محددة.</td>
+<td style="text-align: left;"><strong>حرج</strong></td>
+<td style="text-align: left;">يؤثر بشكل مباشر على سلامة المبنى واستقراره.</td>
+<td style="text-align: left;">تصميم الأساسات بناءً على تقرير فحص التربة والأحمال التصميمية.</td>
+<td style="text-align: left;">المصمم الإنشائي</td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">كل اللوحات</td>
+<td style="text-align: left;">نظام الأحمال الجانبية</td>
+<td style="text-align: left;">عدم وجود أي تصميم أو تفاصيل لجدران القص (Shear Walls) أو أي نظام آخر لمقاومة الرياح والزلازل.</td>
+<td style="text-align: left;"><strong>حرج</strong></td>
+<td style="text-align: left;">المبنى غير آمن ضد القوى الجانبية بدون هذا النظام.</td>
+<td style="text-align: left;">تصميم نظام مقاومة الأحمال الجانبية وتضمينه في المخططات الإنشائية.</td>
+<td style="text-align: left;">المصمم الإنشائي</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">كل اللوحات</td>
+<td style="text-align: left;">المحاور</td>
+<td style="text-align: left;">عدم وجود شبكة محاور إنشائية (Gridlines) لتحديد مواقع العناصر بدقة.</td>
+<td style="text-align: left;"><strong>متوسط</strong></td>
+<td style="text-align: left;">صعوبة في توقيع العناصر الإنشائية بدقة أثناء التنفيذ مما قد يسبب أخطاء.</td>
+<td style="text-align: left;">إضافة شبكة محاور متسقة على جميع المخططات الإنشائية والمعمارية.</td>
+<td style="text-align: left;">المصمم الإنشائي / المعماري</td>
+</tr>
+<tr>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">A1.2, A1.3, A3.0</td>
+<td style="text-align: left;">الهيكل الخشبي</td>
+<td style="text-align: left;">تم تحديد مقاسات مبدئية للجوائز الخشبية (2x12) ولكن لا توجد مخططات هيكلية (Framing Plans) تحدد الكمرات الرئيسية والوصلات وتفاصيل التدعيم.</td>
+<td style="text-align: left;"><strong>حرج</strong></td>
+<td style="text-align: left;">لا يمكن بناء الهيكل الخشبي بشكل صحيح وآمن.</td>
+<td style="text-align: left;">إعداد مخططات هيكلية كاملة (Framing Plans) لجميع الطوابق والأسقف.</td>
+<td style="text-align: left;">المصمم الإنشائي</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1>المرحلة 6 – التناقضات بين اللوحات</h1>
+<p>لا يمكن تحديد تناقضات إنشائية لعدم وجود مخططات إنشائية للمقارنة. المخططات المعمارية تبدو متسقة داخلياً.</p>
+<hr />
+<h1>المرحلة 7 – قائمة التحقق</h1>
+<ul>
+<li>هل المخططات مكتملة؟ <strong>لا</strong> (المخططات الإنشائية مفقودة بالكامل).</li>
+<li>هل توجد تعارضات حرجة؟ <strong>نعم</strong> (التعارض الحرج هو محاولة البناء من مخططات غير مخصصة للتنفيذ الإنشائي).</li>
+<li>هل توجد معلومات مفقودة؟ <strong>نعم</strong> (جميع المعلومات الإنشائية التفصيلية مفقودة).</li>
+<li>هل يمكن التنفيذ مباشرة؟ <strong>لا</strong>.</li>
+<li>هل تحتاج مراجعة إضافية؟ <strong>نعم</strong> (بعد استلام المخططات الإنشائية الكاملة).</li>
+</ul>
+<hr />
+<h1>المرحلة 8 – الملخص التنفيذي</h1>
+<p>تم استلام ومراجعة مجموعة من المخططات المعمارية لمشروع "Virginia's Farmhouse". تقدم هذه المخططات وصفاً جيداً للتصميم المعماري والمظهر الخارجي والداخلي للمبنى، وهي متسقة ومنظمة بشكل جيد من الناحية المعمارية.</p>
+<p>نقطة الضعف الرئيسية والجوهرية هي أن هذه الحزمة <strong>لا تحتوي على أي مخططات إنشائية تنفيذية</strong>. المعلومات الإنشائية المذكورة هي ملاحظات عامة ووصفية (مثل "هيكل خشبي" أو "قواعد خرسانية") ولا ترقى إلى مستوى التصميم الهندسي الذي يمكن البناء بموجبه.</p>
+<p>أهم المخاطر تتمثل في محاولة استخدام هذه المخططات للتنفيذ، مما سيؤدي حتماً إلى فشل إنشائي أو عدم امتثال لأكواد البناء. المعلومات الناقصة تشمل، على سبيل المثال لا الحصر: تصميم وأبعاد وتسليح الأساسات، تصميم الهيكل الخشبي بالكامل شامل الكمرات والأعمدة والوصلات، وتصميم نظام مقاومة الأحمال الجانبية (جدران القص).</p>
+<p><strong>التوصية النهائية:</strong> يجب عدم استخدام هذه المخططات لأي أعمال تنفيذ. يوصى بتكليف مهندس إنشائي مرخص لإعداد مجموعة كاملة ومتكاملة من المخططات الإنشائية والتفاصيل والمواصفات بناءً على التصميم المعماري المعتمد، مع الأخذ في الاعتبار متطلبات كود البناء المحلي ونتائج تقرير فحص التربة للموقع.</p>
+<hr />
+<h1>المرحلة 9 – مستوى الثقة</h1>
+<ul>
+<li><strong>الملاحظة الرئيسية:</strong> غياب كامل للتصميم والمخططات الإنشائية.<ul>
+<li><strong>نسبة الثقة:</strong> 100%.</li>
+<li><strong>سبب الثقة:</strong> الملاحظة تستند إلى فحص مباشر للمستندات المقدمة، والتي تفتقر بشكل واضح للمخططات الإنشائية القياسية (جداول، تفاصيل تسليح، مخططات هيكلية).</li>
+<li><strong>الحالة:</strong> مؤكدة.</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h1>المرحلة 10 – الجاهزية للتنفيذ</h1>
+<p>يُصنف المشروع حالياً:</p>
+<ul>
+<li><strong>D: غير صالح للتنفيذ</strong><ul>
+<li><strong>السبب:</strong> يتطلب المشروع مرحلة تصميم إنشائي كاملة قبل أن يصبح قابلاً للتنفيذ.</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h1>المرحلة 11 – المراجعة الذاتية (Self Verification)</h1>
+<ul>
+<li>تم التحقق من عدم وجود افتراضات غير مدعومة. التقرير يصف بوضوح ما هو مفقود.</li>
+<li>تم التحقق من عدم إدراج أي بيانات غير موجودة في المخططات (مثل رتبة الخرسانة).</li>
+<li>تم التحقق من عدم وجود تعارض داخلي في التقرير.</li>
+<li>تم حذف أي استنتاج غير مثبت بالأدلة من المخططات.</li>
+</ul>
+<p>التقرير جاهز للإصدار.</p>
+<hr />
+<h1>المرحلة 12 – إخلاء المسؤولية</h1>
+<p>إن هذه المراجعة هي مراجعة فنية أولية تستند فقط إلى المخططات والمعلومات المقدمة. ولا تشكل اعتماداً إنشائياً أو تحققاً من التصميم أو شهادة هندسية مهنية. تظل المسؤولية النهائية على عاتق المهندس الإنشائي المرخص المسجل والجهات المعنية بالاعتماد.</p>
+    </div>
+</body>
+</html>

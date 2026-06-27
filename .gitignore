@@ -1,0 +1,19 @@
+# Environments
+.env
+.env.*
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# macOS
+.DS_Store
+
+# Output files (optional - comment out if you want to commit generated reports)
+# output/
